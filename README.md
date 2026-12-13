@@ -119,3 +119,4 @@ Yes. Add dictionaries under **Options > Settings > Spell Check** and switch the 
 Winedt is a commercial product of Winedt International. LaTeX is a project of the LaTeX3 Project, MiKTeX and TeX Live are separate distributions, and Markdown conversion depends on Pandoc. Windows is a trademark of Microsoft Corporation. Refer to the vendor for licensing terms and current version details.
 
 <!-- m:914da39676 -->
+
